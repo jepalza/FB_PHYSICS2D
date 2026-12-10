@@ -20,3 +20,5 @@ En el ejemplo 1, tenemos estas instrucciones:
 
 Copiar aquí la dll "b3d.dll" y el fichero "blitz3dsdk.bi" de mi versión blitz3d para freebasic -> https://github.com/jepalza/FB_BLITZ3D  
 
+![ejemplo 1](https://github.com/jepalza/FB_PHYSICS2D/blob/main/salida/1.png)
+![ejemplo 2](https://github.com/jepalza/FB_PHYSICS2D/blob/main/salida/2.png)
